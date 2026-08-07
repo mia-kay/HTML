@@ -1,0 +1,25 @@
+.heading {color:indigo;}
+
+p {color:#444;}
+
+h1 {
+     background-color: #9b5454;
+     
+}
+
+img {
+    width: 250px;
+    height: auto;
+    margin: 10px;
+    border-radius: 10px;
+}
+
+#highlight {
+    color: rgb(17, 105, 130);
+    font-weight: bold;
+    font-size: 18px;
+}
+
+body {
+    background-color: lavender;
+}
